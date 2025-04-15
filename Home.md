@@ -8,8 +8,9 @@
 
 ## 📄 자주 찾는 문서:
 
-- [📁 프로젝트 구조](https://github.com/Dopamine-Detoxx/Brain-Cleaner)
-- [🔧 기능 정의]()
+[📁 프로젝트 구조](https://github.com/Dopamine-Detoxx/Brain-Cleaner)
+
+[🔧 기능 정의]()
 
 
 ## 🔌 API
