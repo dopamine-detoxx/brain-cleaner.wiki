@@ -10,5 +10,16 @@
 
 - [📁 프로젝트 구조](https://github.com/Dopamine-Detoxx/Brain-Cleaner)
 - [🔧 기능 정의]()
-- [🔌 API 명세]()
-- [🧪 테스트 전략]()
+
+
+## 🔌 API
+[REST API 명세](API)
+
+[Error Codes](에러-코드)
+
+## 🧭 팀 운영
+[브랜치 전략](브랜치-전략)
+
+[기여 가이드](CONTRIBUTING)
+
+[🧪 테스트 전략]()
