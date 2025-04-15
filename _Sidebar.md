@@ -12,3 +12,15 @@
 
 [UI/UX](https://creatie.ai/file/156644327346168?fileOpenFrom=project&fileTileSwitch=false&page_id=M)
 
+
+## 🔌 API
+[REST API 명세](API)
+
+[Error Codes](에러-코드)
+
+
+## 🧭 팀 운영
+[브랜치 전략](브랜치-전략)
+
+[기여 가이드](CONTRIBUTING)
+
