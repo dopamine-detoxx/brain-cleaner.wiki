@@ -12,6 +12,7 @@
 
 [UI/UX](https://creatie.ai/file/156644327346168?fileOpenFrom=project&fileTileSwitch=false&page_id=M)
 
+[IA + 프로젝트 진행 정보](https://docs.google.com/spreadsheets/d/1ATRlTo2HaofTDMPALSMqEsOhDXJFxFdjHfz-rRjs0bU/edit?gid=1822618941#gid=1822618941)
 
 ## 🔌 API
 [REST API 명세](API)
